@@ -380,10 +380,9 @@
     <nav>
         <div class="container">
             <div class="nav-content">
-                <a href="#" class="logo">🤖 Free AI Agents</a>
+                <a href="#" class="logo">Free AI Agents</a>
                 <div class="search-bar">
                     <input type="text" id="searchInput" placeholder="Search AI agents...">
-                    <span>🔍</span>
                 </div>
                 <div class="nav-links">
                     <a href="#" onclick="showHome()">Home</a>
@@ -447,23 +446,23 @@
                     <a href="#" class="btn" onclick="showAllAgents()">Explore All Agents</a>
                 </div>
 
-                <h2 class="section-title">🌟 Featured Free Agents</h2>
+                <h2 class="section-title">Featured Free Agents</h2>
                 <div class="grid">
                     ${featuredAgents.map(agent => createAgentCard(agent)).join('')}
                 </div>
 
-                <h2 class="section-title">💡 Why Choose Free AI Agents?</h2>
+                <h2 class="section-title">Why Choose Free AI Agents?</h2>
                 <div class="grid">
                     <div class="info-section">
-                        <h3>💰 Cost Effective</h3>
+                        <h3>Cost Effective</h3>
                         <p>Get powerful AI assistance without monthly subscriptions. Perfect for students, hobbyists, and developers on a budget.</p>
                     </div>
                     <div class="info-section">
-                        <h3>🚀 Try Before You Buy</h3>
+                        <h3>Try Before You Buy</h3>
                         <p>Test premium features through free trials and freemium plans before committing to a paid subscription.</p>
                     </div>
                     <div class="info-section">
-                        <h3>🛠️ No Commitment</h3>
+                        <h3>No Commitment</h3>
                         <p>Switch between different AI tools easily without being locked into contracts or long-term commitments.</p>
                     </div>
                 </div>
@@ -481,7 +480,7 @@
         function showAllAgents() {
             currentView = 'all';
             const content = `
-                <h1 class="section-title">🤖 All Free AI Agents</h1>
+                <h1 class="section-title">All Free AI Agents</h1>
                 
                 <div class="filters">
                     <div class="filter-grid">
@@ -593,13 +592,13 @@
 
                 <div class="agent-detail">
                     <div class="features">
-                        <h4>✅ Features</h4>
+                        <h4>Features</h4>
                         <ul>
                             ${agent.features.map(feature => `<li>${feature}</li>`).join('')}
                         </ul>
                     </div>
                     <div class="limitations">
-                        <h4>⚠️ Limitations</h4>
+                        <h4>Limitations</h4>
                         <ul>
                             ${agent.limitations.map(limitation => `<li>${limitation}</li>`).join('')}
                         </ul>
@@ -607,7 +606,7 @@
                 </div>
 
                 <div style="margin-top: 2rem;">
-                    <h3>💡 How to Get Started</h3>
+                    <h3>How to Get Started</h3>
                     <p style="color: #666; line-height: 1.6;">
                         ${getStartedText(agent.pricingType)}
                     </p>
